@@ -1,11 +1,11 @@
 {
-  "recordedAt": "2026-10-07T19:00:03.731Z",
+  "recordedAt": "2026-12-21T16:48:33.127Z",
   "machine": {
-    "platform": "linux 6.17.0-1022-azure x64",
+    "platform": "linux 7.0.0-1024-azure x64",
     "cores": 4,
     "memoryGb": 16.8,
-    "node": "v24.21.0",
-    "load": 0.8
+    "node": "v24.24.0",
+    "load": 1.6
   },
   "hosted": true,
   "pin": 2,
@@ -14,7 +14,7 @@
   "knee": 2,
   "within": 0.1,
   "best": {
-    "2": 433463.134
+    "2": 430528.776
   },
   "options": {
     "counts": [
@@ -33,9 +33,9 @@
     {
       "count": 2,
       "index": 1,
-      "wall": 458288,
+      "wall": 465099,
       "exit": 0,
-      "suite": 457662.209,
+      "suite": 464458.291,
       "expected": 135,
       "unexpected": 0,
       "flaky": 1,
@@ -50,111 +50,111 @@
       "files": [
         {
           "file": "galaxy-scene.spec.ts",
-          "ms": 175681
+          "ms": 186480
         },
         {
           "file": "galaxy-planet-delete.spec.ts",
-          "ms": 82761
+          "ms": 88964
         },
         {
           "file": "a11y.spec.ts",
-          "ms": 74942
+          "ms": 80482
         },
         {
           "file": "galaxy-toast.spec.ts",
-          "ms": 71697
+          "ms": 70608
         },
         {
           "file": "galaxy-webgl.spec.ts",
-          "ms": 66309
-        },
-        {
-          "file": "galaxy-user-stars.spec.ts",
-          "ms": 51760
+          "ms": 67622
         },
         {
           "file": "facilitator-run-link.spec.ts",
-          "ms": 50481
+          "ms": 50963
+        },
+        {
+          "file": "galaxy-user-stars.spec.ts",
+          "ms": 50487
         },
         {
           "file": "galaxy-keys.spec.ts",
-          "ms": 43397
+          "ms": 48156
         },
         {
           "file": "galaxy-undo.spec.ts",
-          "ms": 37260
-        },
-        {
-          "file": "company-search-keys.spec.ts",
-          "ms": 31005
+          "ms": 33279
         },
         {
           "file": "command-palette.spec.ts",
-          "ms": 22411
+          "ms": 26792
+        },
+        {
+          "file": "company-search-keys.spec.ts",
+          "ms": 23370
         },
         {
           "file": "galaxy-landing.spec.ts",
-          "ms": 19680
+          "ms": 19652
         },
         {
           "file": "reduced-motion.spec.ts",
-          "ms": 12649
+          "ms": 12579
         },
         {
           "file": "delegate-run-resume.spec.ts",
-          "ms": 10157
+          "ms": 10947
         },
         {
           "file": "facilitator-grid.spec.ts",
-          "ms": 8381
-        },
-        {
-          "file": "finbench-saved-views.spec.ts",
-          "ms": 7593
-        },
-        {
-          "file": "facilitator-saved-views.spec.ts",
-          "ms": 6214
+          "ms": 8848
         },
         {
           "file": "delegate-store-remote.spec.ts",
-          "ms": 6107
+          "ms": 7708
+        },
+        {
+          "file": "finbench-saved-views.spec.ts",
+          "ms": 7047
+        },
+        {
+          "file": "facilitator-saved-views.spec.ts",
+          "ms": 6304
         },
         {
           "file": "delegate.spec.ts",
-          "ms": 5923
+          "ms": 5912
         },
         {
           "file": "finbench-filters.spec.ts",
-          "ms": 4078
+          "ms": 4544
         },
         {
           "file": "facilitator-window.spec.ts",
-          "ms": 4061
+          "ms": 4517
         },
         {
           "file": "facilitator-keys.spec.ts",
-          "ms": 3691
-        },
-        {
-          "file": "delegate-cold-process.spec.ts",
-          "ms": 2567
+          "ms": 4194
         },
         {
           "file": "delegate-cold-chat.spec.ts",
-          "ms": 2452
+          "ms": 2671
+        },
+        {
+          "file": "delegate-cold-process.spec.ts",
+          "ms": 2248
         },
         {
           "file": "saved-views-keys.spec.ts",
-          "ms": 1511
+          "ms": 1750
         },
         {
           "file": "delegate-shortcuts.spec.ts",
-          "ms": 1047
+          "ms": 1718
         },
         {
           "file": "keyboard-coherence.spec.ts",
-          "ms": 66
+          "ms": 73
         }
       ],
       "readable": true,
@@ -162,522 +162,526 @@
       "tests": [
         {
           "test": "galaxy-planet-delete.spec.ts › removing from the planet panel offers Undo, and Undo restores the view",
-          "ms": 82761
+          "ms": 88964
         },
         {
           "test": "galaxy-scene.spec.ts › double-clicking a star opens planet view; trajectory + reset complete the loop",
-          "ms": 47020
-        },
-        {
-          "test": "galaxy-scene.spec.ts › a company profile leaves the bottom bar’s controls clickable",
-          "ms": 44841
+          "ms": 48737
         },
         {
           "test": "galaxy-keys.spec.ts › every declared binding does something visible",
-          "ms": 43384
-        },
-        {
-          "test": "galaxy-undo.spec.ts › a removal survives a reload, Undo restores the star but not the view",
-          "ms": 37260
-        },
-        {
-          "test": "galaxy-scene.spec.ts › hovering a star shows the tooltip (raycast → store → UI)",
-          "ms": 34794
-        },
-        {
-          "test": "galaxy-user-stars.spec.ts › adding a company creates a persistent star and flies to it",
-          "ms": 33461
+          "ms": 48148
         },
         {
           "test": "galaxy-scene.spec.ts › searching a company by name flies to its star and opens its profile",
-          "ms": 32054
+          "ms": 44994
         },
         {
-          "test": "galaxy-toast.spec.ts › removing the same company twice keeps one Removed toast; Undo restores it",
-          "ms": 31405
+          "test": "galaxy-scene.spec.ts › a company profile leaves the bottom bar’s controls clickable",
+          "ms": 39238
         },
         {
-          "test": "company-search-keys.spec.ts › every declared binding does something visible",
-          "ms": 30996
+          "test": "galaxy-scene.spec.ts › hovering a star shows the tooltip (raycast → store → UI)",
+          "ms": 35731
         },
         {
           "test": "a11y.spec.ts › planet view with the detail panel open is clean",
-          "ms": 29312
+          "ms": 34932
         },
         {
-          "test": "galaxy-webgl.spec.ts › brands without indexed favicons ship stable local logos in the planet panel",
-          "ms": 22866
+          "test": "galaxy-undo.spec.ts › a removal survives a reload, Undo restores the star but not the view",
+          "ms": 33279
+        },
+        {
+          "test": "galaxy-user-stars.spec.ts › adding a company creates a persistent star and flies to it",
+          "ms": 30749
+        },
+        {
+          "test": "galaxy-toast.spec.ts › removing the same company twice keeps one Removed toast; Undo restores it",
+          "ms": 30092
+        },
+        {
+          "test": "company-search-keys.spec.ts › every declared binding does something visible",
+          "ms": 23348
         },
         {
           "test": "galaxy-toast.spec.ts › a hydrated toast keeps only its remaining window (no fresh duration)",
-          "ms": 22818
+          "ms": 23047
+        },
+        {
+          "test": "galaxy-webgl.spec.ts › brands without indexed favicons ship stable local logos in the planet panel",
+          "ms": 22490
         },
         {
           "test": "galaxy-user-stars.spec.ts › the Add Company form rejects a duplicate company name",
-          "ms": 18299
-        },
-        {
-          "test": "a11y.spec.ts › Add Your Company dialog is clean",
-          "ms": 18150
-        },
-        {
-          "test": "galaxy-toast.spec.ts › a toast that expired while away does not resurrect on reload",
-          "ms": 17474
-        },
-        {
-          "test": "galaxy-webgl.spec.ts › the share button invokes the native Web Share API when available",
-          "ms": 17244
+          "ms": 19738
         },
         {
           "test": "galaxy-scene.spec.ts › boots the galaxy and renders the Fortune 500 dataset",
-          "ms": 16972
+          "ms": 17780
+        },
+        {
+          "test": "galaxy-toast.spec.ts › a toast that expired while away does not resurrect on reload",
+          "ms": 17469
+        },
+        {
+          "test": "galaxy-webgl.spec.ts › the share button invokes the native Web Share API when available",
+          "ms": 17222
         },
         {
           "test": "a11y.spec.ts › galaxy overview (canvas + overlays) is clean",
-          "ms": 16224
+          "ms": 16977
         },
         {
-          "test": "galaxy-landing.spec.ts › every landing-page CTA lands in the galaxy tool at /galaxy",
-          "ms": 15804
+          "test": "a11y.spec.ts › Add Your Company dialog is clean",
+          "ms": 16872
         },
         {
           "test": "galaxy-webgl.spec.ts › the share button copies the URL when the Web Share API is unavailable",
-          "ms": 15391
+          "ms": 16574
+        },
+        {
+          "test": "galaxy-landing.spec.ts › every landing-page CTA lands in the galaxy tool at /galaxy",
+          "ms": 15615
         },
         {
           "test": "command-palette.spec.ts › opens from the galaxy surface, renders the groups, closes on Esc",
-          "ms": 8437
-        },
-        {
-          "test": "reduced-motion.spec.ts › Galaxy freezes the idle rotation but keeps rendering",
-          "ms": 7579
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › a half-typed chord shows what completes it, and the console forgets on its own",
-          "ms": 6163
+          "ms": 10889
         },
         {
           "test": "delegate-store-remote.spec.ts › the store gate runs the workshop over the Neon driver, against a real Postgres",
-          "ms": 6107
+          "ms": 7708
+        },
+        {
+          "test": "reduced-motion.spec.ts › Galaxy freezes the idle rotation but keeps rendering",
+          "ms": 7368
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › a half-typed chord shows what completes it, and the console forgets on its own",
+          "ms": 6380
         },
         {
           "test": "facilitator-run-link.spec.ts › the walk says the row it stopped on, and says nothing until it moves",
-          "ms": 5953
-        },
-        {
-          "test": "delegate.spec.ts › composer beam + thinking orb activate while the agent works, then tear down",
-          "ms": 5200
-        },
-        {
-          "test": "reduced-motion.spec.ts › Delegate keeps functional cues but never mounts the decorative orb",
-          "ms": 5070
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › the watch pane shows the submitted result and holds back the score",
-          "ms": 4715
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › g then i and g then n jump the walk to the ends of the room",
-          "ms": 4389
-        },
-        {
-          "test": "facilitator-grid.spec.ts › new sessions stream in via the 4s poll without a reload",
-          "ms": 4342
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › the watch pane mirrors a live run and follows it without a reload",
-          "ms": 4122
+          "ms": 5931
         },
         {
           "test": "command-palette.spec.ts › every declared binding does something visible",
-          "ms": 4025
+          "ms": 5413
+        },
+        {
+          "test": "reduced-motion.spec.ts › Delegate keeps functional cues but never mounts the decorative orb",
+          "ms": 5211
+        },
+        {
+          "test": "delegate.spec.ts › composer beam + thinking orb activate while the agent works, then tear down",
+          "ms": 5097
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › the watch pane shows the submitted result and holds back the score",
+          "ms": 4787
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › g then i and g then n jump the walk to the ends of the room",
+          "ms": 4576
+        },
+        {
+          "test": "facilitator-grid.spec.ts › new sessions stream in via the 4s poll without a reload",
+          "ms": 4318
         },
         {
           "test": "facilitator-keys.spec.ts › every declared binding does something visible",
-          "ms": 3691
+          "ms": 4194
         },
         {
-          "test": "finbench-saved-views.spec.ts › saving the current filters creates a revisitable view",
-          "ms": 3620
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › the walk scrolls the cursor row into view, and only when it is off-screen",
-          "ms": 3107
-        },
-        {
-          "test": "galaxy-webgl.spec.ts › the landing page warns before Enter the galaxy when WebGL is unavailable",
-          "ms": 3033
-        },
-        {
-          "test": "delegate-run-resume.spec.ts › the restore offer previews the run it points at",
-          "ms": 2798
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › the watch pane freezes a submitted run at its submitted clock",
-          "ms": 2733
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › the g namespace reaches the watch, the link, and the views panel",
-          "ms": 2694
-        },
-        {
-          "test": "galaxy-landing.spec.ts › the landing page contact form renders and submits a pre-filled mailto",
-          "ms": 2684
+          "test": "facilitator-run-link.spec.ts › the watch pane mirrors a live run and follows it without a reload",
+          "ms": 4056
         },
         {
           "test": "facilitator-run-link.spec.ts › the shortcut sheet lists every key, dims the dead ones, and quiets the room while it is open",
-          "ms": 2606
+          "ms": 3441
+        },
+        {
+          "test": "galaxy-webgl.spec.ts › the landing page warns before Enter the galaxy when WebGL is unavailable",
+          "ms": 3322
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › the walk scrolls the cursor row into view, and only when it is off-screen",
+          "ms": 3287
+        },
+        {
+          "test": "delegate-run-resume.spec.ts › the restore offer previews the run it points at",
+          "ms": 2982
+        },
+        {
+          "test": "finbench-saved-views.spec.ts › saving the current filters creates a revisitable view",
+          "ms": 2895
+        },
+        {
+          "test": "galaxy-landing.spec.ts › the landing page contact form renders and submits a pre-filled mailto",
+          "ms": 2861
         },
         {
           "test": "delegate-run-resume.spec.ts › a submitted run restores read-only with its detection result",
-          "ms": 2603
+          "ms": 2820
         },
         {
-          "test": "delegate-cold-process.spec.ts › a run started on one process is viewable and submittable on the next one",
-          "ms": 2567
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › j and k walk the grid, and Enter or w watches the row you stopped on",
-          "ms": 2490
+          "test": "facilitator-run-link.spec.ts › the watch pane freezes a submitted run at its submitted clock",
+          "ms": 2793
         },
         {
           "test": "delegate-cold-chat.spec.ts › a turn on a process that never saw the run still knows what came before it",
-          "ms": 2452
+          "ms": 2671
         },
         {
           "test": "galaxy-webgl.spec.ts › the galaxy degrades gracefully when WebGL is unavailable",
-          "ms": 2439
+          "ms": 2575
         },
         {
           "test": "delegate-run-resume.spec.ts › a shared run link toasts on arrival, and only once per tab",
-          "ms": 2377
+          "ms": 2435
         },
         {
-          "test": "command-palette.spec.ts › tasks route lists every published task and navigates to a task page",
-          "ms": 2335
+          "test": "facilitator-run-link.spec.ts › j and k walk the grid, and Enter or w watches the row you stopped on",
+          "ms": 2283
         },
         {
-          "test": "facilitator-window.spec.ts › a room longer than the page is rendered one page deep, and says which page",
-          "ms": 1928
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › the watch pane sweeps with the arrow keys, and yields them to text fields",
-          "ms": 1910
-        },
-        {
-          "test": "a11y.spec.ts › Filter popover is clean while open",
-          "ms": 1871
-        },
-        {
-          "test": "command-palette.spec.ts › a scenario picked from another page deep-links /delegate?scenario=…",
-          "ms": 1796
-        },
-        {
-          "test": "galaxy-webgl.spec.ts › brands without indexed favicons ship stable local logos instead of 404ing",
-          "ms": 1770
-        },
-        {
-          "test": "a11y.spec.ts › landing page is clean",
-          "ms": 1761
-        },
-        {
-          "test": "a11y.spec.ts › workspace is clean while the agent is working (orb + live region)",
-          "ms": 1694
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › a copied submitted-run link restores read-only in a fresh context",
-          "ms": 1680
-        },
-        {
-          "test": "command-palette.spec.ts › a scenario picked while already on /delegate selects it in place",
-          "ms": 1670
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › Escape closes the topmost layer the console opened, and only that",
-          "ms": 1535
+          "test": "delegate-cold-process.spec.ts › a run started on one process is viewable and submittable on the next one",
+          "ms": 2248
         },
         {
           "test": "a11y.spec.ts › run explorer with matrix is clean",
-          "ms": 1508
+          "ms": 2213
         },
         {
-          "test": "saved-views-keys.spec.ts › every declared binding does something visible",
-          "ms": 1498
+          "test": "a11y.spec.ts › Filter popover is clean while open",
+          "ms": 2210
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › the g namespace reaches the watch, the link, and the views panel",
+          "ms": 2209
+        },
+        {
+          "test": "command-palette.spec.ts › a scenario picked while already on /delegate selects it in place",
+          "ms": 2115
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › a copied submitted-run link restores read-only in a fresh context",
+          "ms": 2095
+        },
+        {
+          "test": "command-palette.spec.ts › tasks route lists every published task and navigates to a task page",
+          "ms": 2045
         },
         {
           "test": "facilitator-window.spec.ts › the walk is not clipped by the page: g n still lands on the last participant",
-          "ms": 1464
+          "ms": 2014
         },
         {
-          "test": "galaxy-webgl.spec.ts › the hero starfield draws one static frame under reduced motion",
-          "ms": 1451
+          "test": "facilitator-run-link.spec.ts › the watch pane sweeps with the arrow keys, and yields them to text fields",
+          "ms": 1916
         },
         {
-          "test": "command-palette.spec.ts › Escape leaves a sub-list, and closes the palette only from the root menu",
-          "ms": 1422
+          "test": "command-palette.spec.ts › a scenario picked from another page deep-links /delegate?scenario=…",
+          "ms": 1852
         },
         {
-          "test": "delegate-run-resume.spec.ts › a live run restores from the URL after a refresh, with its thread",
-          "ms": 1400
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › the saved-views popover shields the room from j, k, and w",
-          "ms": 1389
-        },
-        {
-          "test": "command-palette.spec.ts › Backspace leaves a sub-list only while the query is empty",
-          "ms": 1385
-        },
-        {
-          "test": "facilitator-saved-views.spec.ts › a shared view link copies to the clipboard and toasts on open",
-          "ms": 1377
-        },
-        {
-          "test": "a11y.spec.ts › facilitator console with seeded rows is clean",
-          "ms": 1338
+          "test": "galaxy-webgl.spec.ts › brands without indexed favicons ship stable local logos instead of 404ing",
+          "ms": 1831
         },
         {
           "test": "command-palette.spec.ts › searching filters the task list and unknown queries show the empty state",
-          "ms": 1330
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › a copied live-run link restores the workspace in a fresh context",
-          "ms": 1296
-        },
-        {
-          "test": "facilitator-run-link.spec.ts › Home and End jump the sweep to its first and last visible participant",
-          "ms": 1235
-        },
-        {
-          "test": "galaxy-landing.spec.ts › the contact address ships nowhere in the served page or JS (only base64)",
-          "ms": 1192
-        },
-        {
-          "test": "facilitator-saved-views.spec.ts › a filtered and sorted state replays exactly, including the URL shape",
-          "ms": 1132
-        },
-        {
-          "test": "facilitator-saved-views.spec.ts › the default state is savable: a named full-room view restores the unfiltered grid",
-          "ms": 1100
-        },
-        {
-          "test": "a11y.spec.ts › deep-linked filtered state is clean",
-          "ms": 1088
-        },
-        {
-          "test": "galaxy-webgl.spec.ts › the hero starfield scales its star budget down for mobile viewports",
-          "ms": 1083
-        },
-        {
-          "test": "finbench-saved-views.spec.ts › views persist across reloads",
-          "ms": 1076
-        },
-        {
-          "test": "galaxy-webgl.spec.ts › the hero starfield paints and animates immediately on load",
-          "ms": 1032
+          "ms": 1753
         },
         {
           "test": "a11y.spec.ts › landing page is clean",
-          "ms": 999
+          "ms": 1723
         },
         {
-          "test": "finbench-filters.spec.ts › sorting by Task header reorders the rows and lands in the URL",
-          "ms": 999
+          "test": "saved-views-keys.spec.ts › every declared binding does something visible",
+          "ms": 1720
         },
         {
-          "test": "a11y.spec.ts › task detail page is clean",
-          "ms": 997
+          "test": "facilitator-window.spec.ts › a room longer than the page is rendered one page deep, and says which page",
+          "ms": 1633
         },
         {
-          "test": "facilitator-grid.spec.ts › status facet chips show counts and toggle selection",
-          "ms": 921
+          "test": "a11y.spec.ts › deep-linked filtered state is clean",
+          "ms": 1481
+        },
+        {
+          "test": "command-palette.spec.ts › Backspace leaves a sub-list only while the query is empty",
+          "ms": 1449
+        },
+        {
+          "test": "delegate-run-resume.spec.ts › a live run restores from the URL after a refresh, with its thread",
+          "ms": 1431
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › the saved-views popover shields the room from j, k, and w",
+          "ms": 1415
+        },
+        {
+          "test": "facilitator-saved-views.spec.ts › a shared view link copies to the clipboard and toasts on open",
+          "ms": 1380
+        },
+        {
+          "test": "galaxy-webgl.spec.ts › the hero starfield draws one static frame under reduced motion",
+          "ms": 1374
+        },
+        {
+          "test": "command-palette.spec.ts › Escape leaves a sub-list, and closes the palette only from the root menu",
+          "ms": 1261
+        },
+        {
+          "test": "facilitator-saved-views.spec.ts › a filtered and sorted state replays exactly, including the URL shape",
+          "ms": 1237
+        },
+        {
+          "test": "a11y.spec.ts › workspace is clean while the agent is working (orb + live region)",
+          "ms": 1196
+        },
+        {
+          "test": "galaxy-landing.spec.ts › the contact address ships nowhere in the served page or JS (only base64)",
+          "ms": 1176
+        },
+        {
+          "test": "galaxy-webgl.spec.ts › the hero starfield paints and animates immediately on load",
+          "ms": 1175
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › Escape closes the topmost layer the console opened, and only that",
+          "ms": 1153
+        },
+        {
+          "test": "galaxy-webgl.spec.ts › the hero starfield scales its star budget down for mobile viewports",
+          "ms": 1059
         },
         {
           "test": "facilitator-grid.spec.ts › ?scenario= focuses the room and can launch the participant view",
-          "ms": 820
+          "ms": 1047
         },
         {
-          "test": "finbench-saved-views.spec.ts › a view can be renamed and re-iconed",
-          "ms": 820
+          "test": "a11y.spec.ts › facilitator console with seeded rows is clean",
+          "ms": 1046
+        },
+        {
+          "test": "facilitator-saved-views.spec.ts › the default state is savable: a named full-room view restores the unfiltered grid",
+          "ms": 1024
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › a copied live-run link restores the workspace in a fresh context",
+          "ms": 1018
         },
         {
           "test": "finbench-saved-views.spec.ts › views never cross benchmark tracks",
-          "ms": 801
+          "ms": 990
         },
         {
-          "test": "facilitator-grid.spec.ts › sorting state lands in ?sort=/?dir= and defaults drop out",
-          "ms": 779
+          "test": "a11y.spec.ts › task detail page is clean",
+          "ms": 982
         },
         {
-          "test": "facilitator-run-link.spec.ts › the watch pane sweeps the visible participants with prev/next",
-          "ms": 768
+          "test": "facilitator-grid.spec.ts › status facet chips show counts and toggle selection",
+          "ms": 966
         },
         {
-          "test": "facilitator-saved-views.spec.ts › a view can be renamed and re-iconed",
-          "ms": 756
+          "test": "facilitator-run-link.spec.ts › Home and End jump the sweep to its first and last visible participant",
+          "ms": 960
         },
         {
-          "test": "delegate.spec.ts › scenario 6 shows the pending-decision beam until the posting decision is made",
-          "ms": 723
+          "test": "finbench-filters.spec.ts › sorting by Task header reorders the rows and lands in the URL",
+          "ms": 949
         },
         {
-          "test": "facilitator-saved-views.spec.ts › views persist across reloads",
-          "ms": 683
-        },
-        {
-          "test": "finbench-saved-views.spec.ts › Save current is disabled until a filter combination exists",
-          "ms": 647
-        },
-        {
-          "test": "facilitator-saved-views.spec.ts › a hand-edited store row with an unknown sort key applies safely",
-          "ms": 644
+          "test": "finbench-saved-views.spec.ts › views persist across reloads",
+          "ms": 878
         },
         {
           "test": "finbench-saved-views.spec.ts › a view can be deleted",
-          "ms": 629
+          "ms": 875
         },
         {
-          "test": "facilitator-run-link.spec.ts › a shared ?watch= link whose row the status filter hides says so, and offers to show it",
-          "ms": 569
+          "test": "a11y.spec.ts › landing page is clean",
+          "ms": 850
         },
         {
-          "test": "facilitator-run-link.spec.ts › a shared ?watch= link that points at nothing heals into the full room",
-          "ms": 565
+          "test": "facilitator-run-link.spec.ts › the watch pane sweeps the visible participants with prev/next",
+          "ms": 842
         },
         {
-          "test": "facilitator-run-link.spec.ts › the watch pane invents no verdict for a scenario with no planted defect",
-          "ms": 562
+          "test": "finbench-saved-views.spec.ts › a view can be renamed and re-iconed",
+          "ms": 833
         },
         {
-          "test": "finbench-filters.spec.ts › filter popover exposes all eight filterable columns",
-          "ms": 523
+          "test": "delegate.spec.ts › scenario 6 shows the pending-decision beam until the posting decision is made",
+          "ms": 815
         },
         {
-          "test": "facilitator-saved-views.spec.ts › a view can be deleted",
-          "ms": 522
+          "test": "facilitator-saved-views.spec.ts › a view can be renamed and re-iconed",
+          "ms": 762
         },
         {
-          "test": "delegate-run-resume.spec.ts › declining the restore offer strips the params and stays clean",
-          "ms": 504
+          "test": "facilitator-saved-views.spec.ts › views persist across reloads",
+          "ms": 759
         },
         {
-          "test": "finbench-filters.spec.ts › removing a filter chip clears the URL param immediately",
-          "ms": 490
-        },
-        {
-          "test": "finbench-filters.spec.ts › driving the UI produces the same URL format as the deep links",
-          "ms": 476
+          "test": "facilitator-grid.spec.ts › sorting state lands in ?sort=/?dir= and defaults drop out",
+          "ms": 737
         },
         {
           "test": "delegate-run-resume.spec.ts › a stale run link degrades to start-fresh guidance",
-          "ms": 475
+          "ms": 660
         },
         {
-          "test": "facilitator-grid.spec.ts › Clear appears only while a facet is active",
-          "ms": 468
+          "test": "facilitator-run-link.spec.ts › a shared ?watch= link whose row the status filter hides says so, and offers to show it",
+          "ms": 656
         },
         {
-          "test": "finbench-filters.spec.ts › garbage ?filters= degrades to the unfiltered view",
-          "ms": 371
+          "test": "facilitator-run-link.spec.ts › a shared ?watch= link that points at nothing heals into the full room",
+          "ms": 635
         },
         {
-          "test": "facilitator-grid.spec.ts › an unknown ?status= value filters to the empty grid without crashing",
-          "ms": 360
+          "test": "delegate-run-resume.spec.ts › declining the restore offer strips the params and stays clean",
+          "ms": 619
         },
         {
-          "test": "facilitator-grid.spec.ts › grid renders the seeded participants with their statuses",
-          "ms": 349
+          "test": "facilitator-saved-views.spec.ts › a hand-edited store row with an unknown sort key applies safely",
+          "ms": 617
+        },
+        {
+          "test": "finbench-saved-views.spec.ts › Save current is disabled until a filter combination exists",
+          "ms": 576
+        },
+        {
+          "test": "finbench-filters.spec.ts › filter popover exposes all eight filterable columns",
+          "ms": 553
         },
         {
           "test": "facilitator-window.spec.ts › a shared watch link to a participant past the page still has a row",
-          "ms": 349
+          "ms": 539
+        },
+        {
+          "test": "facilitator-run-link.spec.ts › the watch pane invents no verdict for a scenario with no planted defect",
+          "ms": 530
+        },
+        {
+          "test": "facilitator-saved-views.spec.ts › a view can be deleted",
+          "ms": 525
+        },
+        {
+          "test": "finbench-filters.spec.ts › driving the UI produces the same URL format as the deep links",
+          "ms": 518
+        },
+        {
+          "test": "facilitator-grid.spec.ts › Clear appears only while a facet is active",
+          "ms": 514
         },
         {
           "test": "facilitator-grid.spec.ts › a deep link with ?status=/?sort=/?dir= reproduces the shared view",
-          "ms": 342
-        },
-        {
-          "test": "finbench-filters.spec.ts › \"is not\" deep link: chip renders the operator and the table keeps only passes",
-          "ms": 321
-        },
-        {
-          "test": "facilitator-window.spec.ts › a view that fits the page is rendered whole, with no note",
-          "ms": 320
-        },
-        {
-          "test": "finbench-filters.spec.ts › numeric \"is between\" deep link over 0–1 fractions",
-          "ms": 304
-        },
-        {
-          "test": "finbench-filters.spec.ts › \"is\" deep link for the one miss resolves to the expected run row",
-          "ms": 303
-        },
-        {
-          "test": "delegate-shortcuts.spec.ts › allows only what no text field, overlay, or modifier owns",
-          "ms": 301
+          "ms": 460
         },
         {
           "test": "finbench-filters.spec.ts › default view: all runs, no filter chips",
-          "ms": 291
+          "ms": 458
+        },
+        {
+          "test": "finbench-filters.spec.ts › \"is not\" deep link: chip renders the operator and the table keeps only passes",
+          "ms": 455
+        },
+        {
+          "test": "finbench-filters.spec.ts › removing a filter chip clears the URL param immediately",
+          "ms": 447
+        },
+        {
+          "test": "finbench-filters.spec.ts › numeric \"is between\" deep link over 0–1 fractions",
+          "ms": 426
+        },
+        {
+          "test": "facilitator-grid.spec.ts › an unknown ?status= value filters to the empty grid without crashing",
+          "ms": 411
+        },
+        {
+          "test": "facilitator-grid.spec.ts › grid renders the seeded participants with their statuses",
+          "ms": 395
+        },
+        {
+          "test": "finbench-filters.spec.ts › \"is\" deep link for the one miss resolves to the expected run row",
+          "ms": 378
+        },
+        {
+          "test": "delegate-shortcuts.spec.ts › allows only what no text field, overlay, or modifier owns",
+          "ms": 375
+        },
+        {
+          "test": "finbench-filters.spec.ts › garbage ?filters= degrades to the unfiltered view",
+          "ms": 360
         },
         {
           "test": "delegate-shortcuts.spec.ts › reads the console state as gates",
-          "ms": 205
+          "ms": 357
         },
         {
           "test": "delegate-shortcuts.spec.ts › builds the key map, the layer mounts and the aria strings from the same rows",
-          "ms": 185
+          "ms": 346
         },
         {
           "test": "delegate-shortcuts.spec.ts › a layer that closed itself on this very key still owns it",
-          "ms": 171
+          "ms": 341
+        },
+        {
+          "test": "facilitator-window.spec.ts › a view that fits the page is rendered whole, with no note",
+          "ms": 331
         },
         {
           "test": "delegate-shortcuts.spec.ts › declares the chord namespace beside the keys, and binds only what it runs",
-          "ms": 168
+          "ms": 262
         },
         {
           "test": "keyboard-coherence.spec.ts › reports each way a declaration can be incoherent, and where",
-          "ms": 41
-        },
-        {
-          "test": "galaxy-keys.spec.ts › the declaration agrees with itself in every state the page can be in",
-          "ms": 11
+          "ms": 35
         },
         {
           "test": "saved-views-keys.spec.ts › the declaration agrees with itself in every state the panel can be in",
-          "ms": 11
-        },
-        {
-          "test": "command-palette.spec.ts › the declaration agrees with itself in every state the palette can be in",
-          "ms": 8
+          "ms": 28
         },
         {
           "test": "delegate-shortcuts.spec.ts › no reachable state lets two bindings claim one key, and every gate is reachable",
-          "ms": 8
-        },
-        {
-          "test": "keyboard-coherence.spec.ts › a coherent manifest reports nothing",
-          "ms": 8
+          "ms": 27
         },
         {
           "test": "company-search-keys.spec.ts › the declaration agrees with itself in every state the field can be in",
-          "ms": 7
+          "ms": 17
         },
         {
-          "test": "delegate-shortcuts.spec.ts › every surface advertises, and the chip offers, exactly what is bound",
-          "ms": 6
-        },
-        {
-          "test": "keyboard-coherence.spec.ts › enumerates every combination of the facts, and only the reachable ones",
-          "ms": 5
-        },
-        {
-          "test": "keyboard-coherence.spec.ts › two rows the page binds itself may share one key only where the state keeps them apart",
-          "ms": 5
+          "test": "command-palette.spec.ts › the declaration agrees with itself in every state the palette can be in",
+          "ms": 12
         },
         {
           "test": "keyboard-coherence.spec.ts › two declarations describing one binding have to describe it the same way",
+          "ms": 11
+        },
+        {
+          "test": "keyboard-coherence.spec.ts › two rows the page binds itself may share one key only where the state keeps them apart",
+          "ms": 10
+        },
+        {
+          "test": "delegate-shortcuts.spec.ts › every surface advertises, and the chip offers, exactly what is bound",
+          "ms": 8
+        },
+        {
+          "test": "keyboard-coherence.spec.ts › enumerates every combination of the facts, and only the reachable ones",
+          "ms": 8
+        },
+        {
+          "test": "galaxy-keys.spec.ts › the declaration agrees with itself in every state the page can be in",
+          "ms": 6
+        },
+        {
+          "test": "keyboard-coherence.spec.ts › a coherent manifest reports nothing",
+          "ms": 6
+        },
+        {
+          "test": "company-search-keys.spec.ts › the field advertises exactly the keys it answers to, in every state",
           "ms": 5
         },
         {
@@ -685,19 +689,15 @@
           "ms": 3
         },
         {
-          "test": "delegate-shortcuts.spec.ts › the one binding this console documents for another surface is the one that surface binds",
+          "test": "keyboard-coherence.spec.ts › a check that walks no state says so instead of passing",
           "ms": 3
         },
         {
-          "test": "company-search-keys.spec.ts › the field advertises exactly the keys it answers to, in every state",
+          "test": "delegate-shortcuts.spec.ts › the one binding this console documents for another surface is the one that surface binds",
           "ms": 2
         },
         {
           "test": "galaxy-keys.spec.ts › the rung the page answers Escape with is the rung the field documents",
-          "ms": 2
-        },
-        {
-          "test": "keyboard-coherence.spec.ts › a check that walks no state says so instead of passing",
           "ms": 2
         },
         {
@@ -709,9 +709,9 @@
     {
       "count": 2,
       "index": 2,
-      "wall": 433982,
+      "wall": 431064,
       "exit": 0,
-      "suite": 433463.134,
+      "suite": 430528.776,
       "expected": 136,
       "unexpected": 0,
       "flaky": 0,
@@ -721,111 +721,111 @@
       "files": [
         {
           "file": "galaxy-scene.spec.ts",
-          "ms": 175899
-        },
-        {
-          "file": "galaxy-planet-delete.spec.ts",
-          "ms": 90752
+          "ms": 180070
         },
         {
           "file": "a11y.spec.ts",
-          "ms": 73285
+          "ms": 78712
         },
         {
           "file": "galaxy-toast.spec.ts",
-          "ms": 70408
+          "ms": 70138
         },
         {
           "file": "galaxy-webgl.spec.ts",
-          "ms": 62881
+          "ms": 63458
         },
         {
           "file": "galaxy-user-stars.spec.ts",
-          "ms": 53997
+          "ms": 53870
         },
         {
-          "file": "galaxy-keys.spec.ts",
-          "ms": 51903
+          "file": "galaxy-planet-delete.spec.ts",
+          "ms": 52369
         },
         {
           "file": "facilitator-run-link.spec.ts",
-          "ms": 50811
+          "ms": 51538
+        },
+        {
+          "file": "galaxy-keys.spec.ts",
+          "ms": 49962
         },
         {
           "file": "galaxy-undo.spec.ts",
-          "ms": 33832
+          "ms": 33765
         },
         {
           "file": "company-search-keys.spec.ts",
-          "ms": 23092
+          "ms": 28765
         },
         {
           "file": "command-palette.spec.ts",
-          "ms": 21121
+          "ms": 23857
         },
         {
           "file": "galaxy-landing.spec.ts",
-          "ms": 19071
+          "ms": 20846
         },
         {
           "file": "reduced-motion.spec.ts",
-          "ms": 14565
+          "ms": 14914
         },
         {
           "file": "delegate-run-resume.spec.ts",
-          "ms": 10833
+          "ms": 11034
         },
         {
           "file": "facilitator-grid.spec.ts",
-          "ms": 8739
+          "ms": 8201
         },
         {
           "file": "delegate-store-remote.spec.ts",
-          "ms": 6250
+          "ms": 7303
         },
         {
           "file": "facilitator-saved-views.spec.ts",
-          "ms": 6229
-        },
-        {
-          "file": "delegate.spec.ts",
-          "ms": 5847
+          "ms": 6599
         },
         {
           "file": "finbench-saved-views.spec.ts",
-          "ms": 5066
+          "ms": 5727
         },
         {
-          "file": "finbench-filters.spec.ts",
-          "ms": 4466
-        },
-        {
-          "file": "facilitator-keys.spec.ts",
-          "ms": 4426
+          "file": "delegate.spec.ts",
+          "ms": 5679
         },
         {
           "file": "facilitator-window.spec.ts",
-          "ms": 4119
+          "ms": 4653
         },
         {
-          "file": "delegate-cold-chat.spec.ts",
-          "ms": 2578
+          "file": "finbench-filters.spec.ts",
+          "ms": 4470
+        },
+        {
+          "file": "facilitator-keys.spec.ts",
+          "ms": 3603
         },
         {
           "file": "delegate-cold-process.spec.ts",
-          "ms": 2268
+          "ms": 2588
+        },
+        {
+          "file": "delegate-cold-chat.spec.ts",
+          "ms": 2470
         },
         {
           "file": "saved-views-keys.spec.ts",
-          "ms": 1823
+          "ms": 1934
         },
         {
           "file": "delegate-shortcuts.spec.ts",
-          "ms": 1705
+          "ms": 1107
         },
         {
           "file": "keyboard-coherence.spec.ts",
-          "ms": 85
+          "ms": 51
         }
       ],
       "readable": true,
@@ -834,17 +834,281 @@
     {
       "count": 3,
       "index": 1,
-      "wall": 794420,
-      "exit": 0,
-      "suite": 793893.464,
+      "wall": 455561,
+      "exit": 1,
+      "suite": 455022.942,
+      "expected": 135,
+      "unexpected": 1,
+      "flaky": 0,
+      "skipped": 0,
+      "timeouts": [],
+      "flakyTests": [],
+      "files": [
+        {
+          "file": "galaxy-scene.spec.ts",
+          "ms": 274629
+        },
+        {
+          "file": "galaxy-undo.spec.ts",
+          "ms": 202626
+        },
+        {
+          "file": "galaxy-webgl.spec.ts",
+          "ms": 95416
+        },
+        {
+          "file": "a11y.spec.ts",
+          "ms": 95059
+        },
+        {
+          "file": "galaxy-toast.spec.ts",
+          "ms": 90629
+        },
+        {
+          "file": "galaxy-planet-delete.spec.ts",
+          "ms": 84726
+        },
+        {
+          "file": "galaxy-user-stars.spec.ts",
+          "ms": 69917
+        },
+        {
+          "file": "galaxy-keys.spec.ts",
+          "ms": 67260
+        },
+        {
+          "file": "facilitator-run-link.spec.ts",
+          "ms": 63993
+        },
+        {
+          "file": "company-search-keys.spec.ts",
+          "ms": 44376
+        },
+        {
+          "file": "command-palette.spec.ts",
+          "ms": 35603
+        },
+        {
+          "file": "galaxy-landing.spec.ts",
+          "ms": 24586
+        },
+        {
+          "file": "reduced-motion.spec.ts",
+          "ms": 16274
+        },
+        {
+          "file": "delegate-run-resume.spec.ts",
+          "ms": 13461
+        },
+        {
+          "file": "delegate-store-remote.spec.ts",
+          "ms": 12454
+        },
+        {
+          "file": "facilitator-grid.spec.ts",
+          "ms": 11648
+        },
+        {
+          "file": "facilitator-saved-views.spec.ts",
+          "ms": 11537
+        },
+        {
+          "file": "finbench-saved-views.spec.ts",
+          "ms": 9454
+        },
+        {
+          "file": "facilitator-keys.spec.ts",
+          "ms": 8202
+        },
+        {
+          "file": "delegate.spec.ts",
+          "ms": 6577
+        },
+        {
+          "file": "finbench-filters.spec.ts",
+          "ms": 6523
+        },
+        {
+          "file": "facilitator-window.spec.ts",
+          "ms": 6209
+        },
+        {
+          "file": "delegate-cold-process.spec.ts",
+          "ms": 4056
+        },
+        {
+          "file": "delegate-cold-chat.spec.ts",
+          "ms": 3486
+        },
+        {
+          "file": "saved-views-keys.spec.ts",
+          "ms": 2836
+        },
+        {
+          "file": "delegate-shortcuts.spec.ts",
+          "ms": 2158
+        },
+        {
+          "file": "keyboard-coherence.spec.ts",
+          "ms": 73
+        }
+      ],
+      "readable": true,
+      "why": null
+    },
+    {
+      "count": 3,
+      "index": 2,
+      "wall": 482168,
+      "exit": 1,
+      "suite": 481638.171,
       "expected": 134,
+      "unexpected": 1,
+      "flaky": 1,
+      "skipped": 0,
+      "timeouts": [],
+      "flakyTests": [
+        {
+          "test": "galaxy-undo.spec.ts › a removal survives a reload, Undo restores the star but not the view",
+          "why": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m"
+        }
+      ],
+      "files": [
+        {
+          "file": "galaxy-scene.spec.ts",
+          "ms": 229810
+        },
+        {
+          "file": "galaxy-undo.spec.ts",
+          "ms": 202137
+        },
+        {
+          "file": "galaxy-toast.spec.ts",
+          "ms": 154181
+        },
+        {
+          "file": "galaxy-planet-delete.spec.ts",
+          "ms": 118290
+        },
+        {
+          "file": "a11y.spec.ts",
+          "ms": 96961
+        },
+        {
+          "file": "galaxy-keys.spec.ts",
+          "ms": 90665
+        },
+        {
+          "file": "galaxy-webgl.spec.ts",
+          "ms": 90575
+        },
+        {
+          "file": "galaxy-user-stars.spec.ts",
+          "ms": 76189
+        },
+        {
+          "file": "facilitator-run-link.spec.ts",
+          "ms": 62192
+        },
+        {
+          "file": "company-search-keys.spec.ts",
+          "ms": 48513
+        },
+        {
+          "file": "command-palette.spec.ts",
+          "ms": 35596
+        },
+        {
+          "file": "galaxy-landing.spec.ts",
+          "ms": 22577
+        },
+        {
+          "file": "reduced-motion.spec.ts",
+          "ms": 19875
+        },
+        {
+          "file": "delegate-run-resume.spec.ts",
+          "ms": 13828
+        },
+        {
+          "file": "facilitator-grid.spec.ts",
+          "ms": 12136
+        },
+        {
+          "file": "delegate-store-remote.spec.ts",
+          "ms": 11331
+        },
+        {
+          "file": "facilitator-saved-views.spec.ts",
+          "ms": 10052
+        },
+        {
+          "file": "finbench-saved-views.spec.ts",
+          "ms": 8256
+        },
+        {
+          "file": "facilitator-keys.spec.ts",
+          "ms": 8019
+        },
+        {
+          "file": "facilitator-window.spec.ts",
+          "ms": 6816
+        },
+        {
+          "file": "delegate.spec.ts",
+          "ms": 6379
+        },
+        {
+          "file": "finbench-filters.spec.ts",
+          "ms": 6353
+        },
+        {
+          "file": "delegate-cold-process.spec.ts",
+          "ms": 3846
+        },
+        {
+          "file": "delegate-cold-chat.spec.ts",
+          "ms": 2966
+        },
+        {
+          "file": "saved-views-keys.spec.ts",
+          "ms": 2527
+        },
+        {
+          "file": "delegate-shortcuts.spec.ts",
+          "ms": 2371
+        },
+        {
+          "file": "keyboard-coherence.spec.ts",
+          "ms": 169
+        }
+      ],
+      "readable": true,
+      "why": null
+    },
+    {
+      "count": 4,
+      "index": 1,
+      "wall": 846505,
+      "exit": 0,
+      "suite": 845965.079,
+      "expected": 132,
       "unexpected": 0,
-      "flaky": 2,
+      "flaky": 4,
       "skipped": 0,
       "timeouts": [
+        "galaxy-planet-delete.spec.ts › removing from the planet panel offers Undo, and Undo restores the view",
         "galaxy-undo.spec.ts › a removal survives a reload, Undo restores the star but not the view"
       ],
       "flakyTests": [
+        {
+          "test": "finbench-filters.spec.ts › driving the UI produces the same URL format as the deep links",
+          "why": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m"
+        },
+        {
+          "test": "galaxy-planet-delete.spec.ts › removing from the planet panel offers Undo, and Undo restores the view",
+          "why": "\u001b[31mTest timeout of 600000ms exceeded.\u001b[39m"
+        },
         {
           "test": "galaxy-toast.spec.ts › a hydrated toast keeps only its remaining window (no fresh duration)",
           "why": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m"
@@ -856,369 +1120,112 @@
       ],
       "files": [
         {
-          "file": "galaxy-undo.spec.ts",
-          "ms": 516852
-        },
-        {
-          "file": "galaxy-scene.spec.ts",
-          "ms": 237909
-        },
-        {
-          "file": "galaxy-toast.spec.ts",
-          "ms": 147766
-        },
-        {
           "file": "galaxy-planet-delete.spec.ts",
-          "ms": 119175
-        },
-        {
-          "file": "a11y.spec.ts",
-          "ms": 94518
-        },
-        {
-          "file": "galaxy-webgl.spec.ts",
-          "ms": 79218
-        },
-        {
-          "file": "galaxy-keys.spec.ts",
-          "ms": 76653
-        },
-        {
-          "file": "galaxy-user-stars.spec.ts",
-          "ms": 66393
-        },
-        {
-          "file": "facilitator-run-link.spec.ts",
-          "ms": 61925
-        },
-        {
-          "file": "company-search-keys.spec.ts",
-          "ms": 43676
-        },
-        {
-          "file": "command-palette.spec.ts",
-          "ms": 32914
-        },
-        {
-          "file": "galaxy-landing.spec.ts",
-          "ms": 21539
-        },
-        {
-          "file": "reduced-motion.spec.ts",
-          "ms": 19599
-        },
-        {
-          "file": "delegate-run-resume.spec.ts",
-          "ms": 13320
-        },
-        {
-          "file": "facilitator-grid.spec.ts",
-          "ms": 11456
-        },
-        {
-          "file": "facilitator-saved-views.spec.ts",
-          "ms": 11101
-        },
-        {
-          "file": "delegate-store-remote.spec.ts",
-          "ms": 9963
-        },
-        {
-          "file": "finbench-saved-views.spec.ts",
-          "ms": 8704
-        },
-        {
-          "file": "facilitator-keys.spec.ts",
-          "ms": 7619
-        },
-        {
-          "file": "delegate.spec.ts",
-          "ms": 6507
-        },
-        {
-          "file": "finbench-filters.spec.ts",
-          "ms": 6486
-        },
-        {
-          "file": "facilitator-window.spec.ts",
-          "ms": 6465
-        },
-        {
-          "file": "delegate-cold-process.spec.ts",
-          "ms": 3944
-        },
-        {
-          "file": "delegate-cold-chat.spec.ts",
-          "ms": 3169
-        },
-        {
-          "file": "saved-views-keys.spec.ts",
-          "ms": 3159
-        },
-        {
-          "file": "delegate-shortcuts.spec.ts",
-          "ms": 2455
-        },
-        {
-          "file": "keyboard-coherence.spec.ts",
-          "ms": 99
-        }
-      ],
-      "readable": true,
-      "why": null
-    },
-    {
-      "count": 3,
-      "index": 2,
-      "wall": 979520,
-      "exit": 0,
-      "suite": 978968.081,
-      "expected": 135,
-      "unexpected": 0,
-      "flaky": 1,
-      "skipped": 0,
-      "timeouts": [
-        "galaxy-planet-delete.spec.ts › removing from the planet panel offers Undo, and Undo restores the view"
-      ],
-      "flakyTests": [
-        {
-          "test": "galaxy-planet-delete.spec.ts › removing from the planet panel offers Undo, and Undo restores the view",
-          "why": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m"
-        }
-      ],
-      "files": [
-        {
-          "file": "galaxy-planet-delete.spec.ts",
-          "ms": 819839
-        },
-        {
-          "file": "galaxy-scene.spec.ts",
-          "ms": 242743
-        },
-        {
-          "file": "a11y.spec.ts",
-          "ms": 96833
-        },
-        {
-          "file": "galaxy-toast.spec.ts",
-          "ms": 80779
-        },
-        {
-          "file": "galaxy-webgl.spec.ts",
-          "ms": 77278
-        },
-        {
-          "file": "galaxy-keys.spec.ts",
-          "ms": 76665
-        },
-        {
-          "file": "galaxy-user-stars.spec.ts",
-          "ms": 72248
-        },
-        {
-          "file": "facilitator-run-link.spec.ts",
-          "ms": 61342
+          "ms": 696420
         },
         {
           "file": "galaxy-undo.spec.ts",
-          "ms": 45622
+          "ms": 556003
         },
-        {
-          "file": "company-search-keys.spec.ts",
-          "ms": 42306
-        },
-        {
-          "file": "command-palette.spec.ts",
-          "ms": 32692
-        },
-        {
-          "file": "galaxy-landing.spec.ts",
-          "ms": 21678
-        },
-        {
-          "file": "reduced-motion.spec.ts",
-          "ms": 18118
-        },
-        {
-          "file": "delegate-run-resume.spec.ts",
-          "ms": 13353
-        },
-        {
-          "file": "facilitator-saved-views.spec.ts",
-          "ms": 11887
-        },
-        {
-          "file": "facilitator-grid.spec.ts",
-          "ms": 11784
-        },
-        {
-          "file": "delegate-store-remote.spec.ts",
-          "ms": 9881
-        },
-        {
-          "file": "finbench-saved-views.spec.ts",
-          "ms": 7902
-        },
-        {
-          "file": "facilitator-keys.spec.ts",
-          "ms": 7480
-        },
-        {
-          "file": "facilitator-window.spec.ts",
-          "ms": 7341
-        },
-        {
-          "file": "delegate.spec.ts",
-          "ms": 6611
-        },
-        {
-          "file": "finbench-filters.spec.ts",
-          "ms": 6130
-        },
-        {
-          "file": "delegate-cold-process.spec.ts",
-          "ms": 3924
-        },
-        {
-          "file": "delegate-cold-chat.spec.ts",
-          "ms": 3440
-        },
-        {
-          "file": "saved-views-keys.spec.ts",
-          "ms": 2578
-        },
-        {
-          "file": "delegate-shortcuts.spec.ts",
-          "ms": 2241
-        },
-        {
-          "file": "keyboard-coherence.spec.ts",
-          "ms": 158
-        }
-      ],
-      "readable": true,
-      "why": null
-    },
-    {
-      "count": 4,
-      "index": 1,
-      "wall": 457970,
-      "exit": 1,
-      "suite": 457435.73000000004,
-      "expected": 134,
-      "unexpected": 2,
-      "flaky": 0,
-      "skipped": 0,
-      "timeouts": [],
-      "flakyTests": [],
-      "files": [
         {
           "file": "galaxy-scene.spec.ts",
-          "ms": 310696
-        },
-        {
-          "file": "galaxy-undo.spec.ts",
-          "ms": 247434
+          "ms": 286925
         },
         {
           "file": "galaxy-toast.spec.ts",
-          "ms": 192545
-        },
-        {
-          "file": "galaxy-planet-delete.spec.ts",
-          "ms": 139401
+          "ms": 180436
         },
         {
           "file": "a11y.spec.ts",
-          "ms": 115629
-        },
-        {
-          "file": "galaxy-webgl.spec.ts",
-          "ms": 93747
+          "ms": 118991
         },
         {
           "file": "galaxy-keys.spec.ts",
-          "ms": 90372
+          "ms": 117650
+        },
+        {
+          "file": "galaxy-webgl.spec.ts",
+          "ms": 92828
         },
         {
           "file": "galaxy-user-stars.spec.ts",
-          "ms": 88811
+          "ms": 90902
         },
         {
           "file": "facilitator-run-link.spec.ts",
-          "ms": 75464
+          "ms": 74088
         },
         {
           "file": "company-search-keys.spec.ts",
-          "ms": 54450
+          "ms": 64535
         },
         {
           "file": "command-palette.spec.ts",
-          "ms": 37872
+          "ms": 42302
         },
         {
           "file": "galaxy-landing.spec.ts",
-          "ms": 29343
+          "ms": 30905
         },
         {
           "file": "reduced-motion.spec.ts",
-          "ms": 24024
-        },
-        {
-          "file": "delegate-run-resume.spec.ts",
-          "ms": 16405
-        },
-        {
-          "file": "facilitator-grid.spec.ts",
-          "ms": 15504
+          "ms": 21325
         },
         {
           "file": "delegate-store-remote.spec.ts",
-          "ms": 15319
+          "ms": 18581
+        },
+        {
+          "file": "delegate-run-resume.spec.ts",
+          "ms": 17465
+        },
+        {
+          "file": "facilitator-grid.spec.ts",
+          "ms": 16114
         },
         {
           "file": "finbench-saved-views.spec.ts",
-          "ms": 14143
-        },
-        {
-          "file": "facilitator-keys.spec.ts",
-          "ms": 12889
-        },
-        {
-          "file": "facilitator-saved-views.spec.ts",
-          "ms": 11740
-        },
-        {
-          "file": "facilitator-window.spec.ts",
-          "ms": 10453
+          "ms": 14658
         },
         {
           "file": "finbench-filters.spec.ts",
-          "ms": 10364
+          "ms": 14021
+        },
+        {
+          "file": "facilitator-saved-views.spec.ts",
+          "ms": 13413
+        },
+        {
+          "file": "facilitator-keys.spec.ts",
+          "ms": 12098
+        },
+        {
+          "file": "facilitator-window.spec.ts",
+          "ms": 9743
         },
         {
           "file": "delegate.spec.ts",
-          "ms": 7344
-        },
-        {
-          "file": "delegate-cold-process.spec.ts",
-          "ms": 5355
+          "ms": 7509
         },
         {
           "file": "delegate-cold-chat.spec.ts",
-          "ms": 4248
+          "ms": 4760
+        },
+        {
+          "file": "delegate-cold-process.spec.ts",
+          "ms": 4751
         },
         {
           "file": "saved-views-keys.spec.ts",
-          "ms": 3601
+          "ms": 4001
         },
         {
           "file": "delegate-shortcuts.spec.ts",
-          "ms": 2696
+          "ms": 2889
         },
         {
           "file": "keyboard-coherence.spec.ts",
-          "ms": 282
+          "ms": 183
         }
       ],
       "readable": true,
@@ -1227,17 +1234,26 @@
     {
       "count": 4,
       "index": 2,
-      "wall": 688054,
+      "wall": 992559,
       "exit": 1,
-      "suite": 687504.16,
-      "expected": 134,
+      "suite": 992015.939,
+      "expected": 132,
       "unexpected": 1,
-      "flaky": 1,
+      "flaky": 3,
       "skipped": 0,
       "timeouts": [
+        "galaxy-planet-delete.spec.ts › removing from the planet panel offers Undo, and Undo restores the view",
         "galaxy-undo.spec.ts › a removal survives a reload, Undo restores the star but not the view"
       ],
       "flakyTests": [
+        {
+          "test": "facilitator-keys.spec.ts › every declared binding does something visible",
+          "why": "Error: the cursor started away from the first row"
+        },
+        {
+          "test": "galaxy-planet-delete.spec.ts › removing from the planet panel offers Undo, and Undo restores the view",
+          "why": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m"
+        },
         {
           "test": "galaxy-undo.spec.ts › a removal survives a reload, Undo restores the star but not the view",
           "why": "\u001b[31mTest timeout of 420000ms exceeded.\u001b[39m"
@@ -1245,112 +1261,112 @@
       ],
       "files": [
         {
+          "file": "galaxy-planet-delete.spec.ts",
+          "ms": 838360
+        },
+        {
           "file": "galaxy-undo.spec.ts",
-          "ms": 451540
+          "ms": 467244
         },
         {
           "file": "galaxy-scene.spec.ts",
-          "ms": 297720
+          "ms": 294149
         },
         {
           "file": "galaxy-toast.spec.ts",
-          "ms": 193643
-        },
-        {
-          "file": "galaxy-planet-delete.spec.ts",
-          "ms": 139090
-        },
-        {
-          "file": "a11y.spec.ts",
-          "ms": 123445
+          "ms": 174133
         },
         {
           "file": "galaxy-keys.spec.ts",
-          "ms": 118960
+          "ms": 127572
+        },
+        {
+          "file": "a11y.spec.ts",
+          "ms": 116824
         },
         {
           "file": "galaxy-webgl.spec.ts",
-          "ms": 101524
+          "ms": 108822
         },
         {
           "file": "galaxy-user-stars.spec.ts",
-          "ms": 92762
+          "ms": 93501
         },
         {
           "file": "facilitator-run-link.spec.ts",
-          "ms": 79089
+          "ms": 75184
         },
         {
           "file": "company-search-keys.spec.ts",
-          "ms": 60439
+          "ms": 59787
         },
         {
           "file": "command-palette.spec.ts",
-          "ms": 41906
-        },
-        {
-          "file": "galaxy-landing.spec.ts",
-          "ms": 28467
-        },
-        {
-          "file": "reduced-motion.spec.ts",
-          "ms": 21101
-        },
-        {
-          "file": "delegate-run-resume.spec.ts",
-          "ms": 18072
-        },
-        {
-          "file": "facilitator-grid.spec.ts",
-          "ms": 16452
-        },
-        {
-          "file": "delegate-store-remote.spec.ts",
-          "ms": 15477
-        },
-        {
-          "file": "finbench-saved-views.spec.ts",
-          "ms": 14971
-        },
-        {
-          "file": "facilitator-saved-views.spec.ts",
-          "ms": 13816
+          "ms": 39495
         },
         {
           "file": "facilitator-keys.spec.ts",
-          "ms": 12372
+          "ms": 26440
         },
         {
-          "file": "finbench-filters.spec.ts",
-          "ms": 10917
+          "file": "galaxy-landing.spec.ts",
+          "ms": 25992
+        },
+        {
+          "file": "reduced-motion.spec.ts",
+          "ms": 23639
+        },
+        {
+          "file": "delegate-store-remote.spec.ts",
+          "ms": 17498
+        },
+        {
+          "file": "delegate-run-resume.spec.ts",
+          "ms": 16919
+        },
+        {
+          "file": "facilitator-saved-views.spec.ts",
+          "ms": 15701
+        },
+        {
+          "file": "facilitator-grid.spec.ts",
+          "ms": 15289
+        },
+        {
+          "file": "finbench-saved-views.spec.ts",
+          "ms": 13260
         },
         {
           "file": "facilitator-window.spec.ts",
-          "ms": 10836
+          "ms": 12503
+        },
+        {
+          "file": "finbench-filters.spec.ts",
+          "ms": 11097
         },
         {
           "file": "delegate.spec.ts",
-          "ms": 7903
+          "ms": 7831
         },
         {
           "file": "delegate-cold-process.spec.ts",
-          "ms": 6439
+          "ms": 6250
         },
         {
           "file": "delegate-cold-chat.spec.ts",
-          "ms": 4286
+          "ms": 4642
         },
         {
           "file": "saved-views-keys.spec.ts",
-          "ms": 3211
+          "ms": 2972
         },
         {
           "file": "delegate-shortcuts.spec.ts",
-          "ms": 3208
+          "ms": 2605
         },
         {
           "file": "keyboard-coherence.spec.ts",
-          "ms": 167
+          "ms": 131
         }
       ],
       "readable": true,
